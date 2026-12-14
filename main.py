@@ -50,6 +50,7 @@ LINE = (
 def main():
     assert 1 <= len(LINE) <= 140, "entry must fit the 140-character cap"
     assert LINE.endswith("list."), "funny word lands last"
+    assert LINE.startswith("I thank ChatGPT"), "politeness lands first"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as handle:
         handle.write(LINE)
